@@ -10,7 +10,8 @@ Each Map is conveyed using a few tilesets:
 - [ ] 'Martian' red sandy dunes
 - [ ] 'Venusian' acidic yellow wastes
 - [ ] 'Europan' icy and fissured
- 
+- [ ] 'Space' black void & spinning planets/moons
+
 ## Maps
 - [ ] Solar System Map
 
