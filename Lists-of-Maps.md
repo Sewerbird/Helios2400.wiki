@@ -15,20 +15,20 @@ Each Map is conveyed using a few tilesets:
 ## Maps
 - [ ] Solar System Map
 
-- [ ] *Earth*
-- [ ] *Venus*
-- [ ] *Mars*
-- [ ] Ganymede (Jupiter)
-- [ ] Titan (Saturn)
-- [ ] *Mercury*
-- [ ] Callisto (Jupiter)
-- [ ] Io (Jupiter)
+- [ ] **Earth**
+- [ ] **Venus**
+- [ ] **Mars**
+- [ ] Ganymede (*Jupiter*)
+- [ ] Titan (*Saturn*)
+- [ ] **Mercury**
+- [ ] Callisto (*Jupiter*)
+- [ ] Io (*Jupiter*)
 - [ ] Luna (Earth)
-- [ ] Europa (Jupiter)
-- [ ] Triton (Neptune)
-- [ ] *Pluto*
-- [ ] Titania (Uranus)
-- [ ] Rhea (Saturn)
-- [ ] Oberon (Uranus)
-- [ ] Iapetus (Saturn)
-- [ ] Charon (Pluto)
+- [ ] Europa (*Jupiter*)
+- [ ] Triton (*Neptune*)
+- [ ] **Pluto**
+- [ ] Titania (*Uranus*)
+- [ ] Rhea (*Saturn*)
+- [ ] Oberon (*Uranus*)
+- [ ] Iapetus (*Saturn*)
+- [ ] Charon (*Pluto*)
