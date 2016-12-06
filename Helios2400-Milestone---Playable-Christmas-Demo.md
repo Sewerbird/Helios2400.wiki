@@ -22,6 +22,8 @@ The game will have two human players on the same machine, and so just needs a 't
 
 ## Planet Surface
 
+I'd like to have the movement of troops all wrapped up for basic overland travel. Movement should use up movement points that get replenished each turn.
+
 - [ ] Restrict Army Movements to Land
 - [ ] Implement Movement Budget for Units
 - [ ] Display Move Path
