@@ -24,7 +24,7 @@ Here is my distillation of the feedback we came up with after reviewing the Chri
 - Cull things like 'stateful' 'moveable' 'placeable' and rely on the GameInfo where possible
 - UI design tool would be very helpful. Opensource contribution to the Löve2d community?
 
-## Marketting
+## Marketing
 
 - Rename the game from Helios2400 to something better. Sun gods?
 - Make a user-facing website with a 'latest build' download for the different platforms
