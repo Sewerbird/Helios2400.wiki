@@ -12,17 +12,29 @@ Here is my distillation of the feedback we came up with after reviewing the Chri
 
 ## Codebase
 
+The codebase has started to be a bit of a bramble, but isn't out of control yet, so now is a good time to trim back the hedge.
+
+### UI
+
 - State-machine logic is terribly needed within and across UI elements, and the UI should be stack-based
+- UI design tool would be very helpful. Opensource contribution to the Löve2d community?
+
+### Registry
+
 - Registry lookup is varied in style and 'aggressiveness', and could be streamlined/standardized
 - GameInfo lookup by 'gs_type' should be refactored into more elegant accessors/querors
 - Structures should be moved into the registry as Views
 - Unify signatures on functions & reduce the passing of `registry` and polymorphic collections. Singleton registry?
+
+### GameObjects
 - Refactor Loader class into the actual Loader and our debug Random Scenario Generator
 - GameInfo would be well-served being a class heirarchy
+- Cull things like 'stateful' 'moveable' 'placeable' and rely on the GameInfo where possible
+
+### Testing
+
 - Cull stupid tests
 - Make integration tests & manual test specifications
-- Cull things like 'stateful' 'moveable' 'placeable' and rely on the GameInfo where possible
-- UI design tool would be very helpful. Opensource contribution to the Löve2d community?
 
 ## Marketing
 
